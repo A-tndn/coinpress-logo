@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">CoinPress</title>
+  <desc id="desc">A gold coin being stamped by a violet press.</desc>
+  <defs>
+    <linearGradient id="bg" x1="70" y1="44" x2="450" y2="468" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21174A"/>
+      <stop offset="1" stop-color="#10182C"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="135" y1="186" x2="356" y2="398" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7A0"/>
+      <stop offset=".52" stop-color="#E9B94E"/>
+      <stop offset="1" stop-color="#B8751C"/>
+    </linearGradient>
+    <linearGradient id="press" x1="145" y1="64" x2="368" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B4A7FF"/>
+      <stop offset="1" stop-color="#6B5CE7"/>
+    </linearGradient>
+    <filter id="shadow" x="58" y="38" width="396" height="438" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#080813" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <circle cx="256" cy="256" r="244" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="226" fill="none" stroke="#FFFFFF" stroke-opacity=".1" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <path d="M136 89c0-13 10-23 23-23h194c13 0 23 10 23 23v28H136V89Z" fill="url(#press)"/>
+    <path d="M171 117h170v49H171z" fill="#8274EF"/>
+    <path d="M196 166h120v29H196z" fill="#D6CEFF"/>
+    <path d="M160 195h192v22H160z" fill="#5144B9"/>
+    <circle cx="256" cy="307" r="102" fill="url(#gold)"/>
+    <circle cx="256" cy="307" r="84" fill="none" stroke="#FFF1C5" stroke-opacity=".8" stroke-width="7"/>
+    <path d="M288 260c-9-8-20-12-34-12-34 0-57 24-57 59s23 59 57 59c15 0 27-5 36-14l-17-18c-5 5-11 8-19 8-18 0-29-14-29-35s11-35 29-35c8 0 14 3 19 8l15-20Z" fill="#473117"/>
+    <path d="M182 418h148" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="7" stroke-linecap="round"/>
+    <path d="M206 438h100" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
